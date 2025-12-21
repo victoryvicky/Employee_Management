@@ -6,7 +6,6 @@ import axios from "axios";
 const ViewEmployee = () => {
     const { id } = useParams();
     const navigate = useNavigate();
-
     const [employee, setEmployee] = useState(null);
     const [loading, setLoading] = useState(true);   // <-- NEW
 
